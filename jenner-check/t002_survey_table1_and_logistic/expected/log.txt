@@ -1,0 +1,124 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          ***Mock rows with the layout of FinalDataNoAsthma (one row per child, cluster 1-3 from the k-means step, NHANES design variables)***;
+4          data FinalDataNoAsthma;
+5            input SEQN include cluster svi sex2 ridageyr bmi4 generalhealth5 routinecare3 race6 sdmvstra sdmvpsu WTSA2YR;
+6            datalines;
+67         ;
+68         run;
+NOTE: DATA WORK.FINALDATANOASTHMA
+
+NOTE: Processing inline DATALINES (60 lines)
+
+NOTE: The data set WORK.FINALDATANOASTHMA has 60 observations and 13 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+69
+70         ***Re-Code Cluster Data for a Binary Outcome***;
+71         data FinalDataNoAsthma; set FinalDataNoAsthma;
+72         if cluster=1 then cluster3=0;
+73         if cluster=2 then cluster3=1;
+74         if cluster=3 then cluster3=1;
+75         run;
+NOTE: DATA WORK.FINALDATANOASTHMA
+
+
+NOTE: There were 60 observations read from the data set WORK.FINALDATANOASTHMA.
+NOTE: The data set WORK.FINALDATANOASTHMA has 60 observations and 14 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+76         proc freq; tables cluster3*cluster; run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+77
+78         proc surveymeans data=FinalDataNoAsthma;
+79         strata sdmvstra;
+80         cluster sdmvpsu;
+81         weight WTSA2YR;
+82         domain include;
+83         domain cluster;
+84         var RIDAGEYR;
+85         run;
+NOTE: PROC SURVEYMEANS data=WORK.FINALDATANOASTHMA
+
+NOTE: ODS plot written: ./ods_output/surveymeans_summarypanel.svg
+NOTE: ODS plot written: ./ods_output/surveymeans_domainplot.svg
+NOTE: ODS plot written: ./ods_output/surveymeans_domainplot1.svg
+NOTE: PROC SURVEYMEANS completed.
+86
+87         proc surveymeans data=FinalDataNoAsthma;
+88         strata sdmvstra;
+89         cluster sdmvpsu;
+90         weight WTSA2YR;
+91         domain include;
+92         domain cluster;
+93         var svi;
+94         run;
+NOTE: PROC SURVEYMEANS data=WORK.FINALDATANOASTHMA
+
+NOTE: ODS plot written: ./ods_output/surveymeans_summarypanel1.svg
+NOTE: ODS plot written: ./ods_output/surveymeans_domainplot2.svg
+NOTE: ODS plot written: ./ods_output/surveymeans_domainplot3.svg
+NOTE: PROC SURVEYMEANS completed.
+95
+96         *Overall group difference testing;
+97         proc surveyreg data=FinalDataNoAsthma;
+98         strata sdmvstra;
+99         cluster sdmvpsu;
+100        weight WTSA2YR;
+101        domain include;
+102        class cluster;
+103        model ridageyr=cluster/ANOVA;
+104        run;
+NOTE: PROC SURVEYREG data=WORK.FINALDATANOASTHMA
+
+NOTE: PROC SURVEYREG completed.
+105
+106        proc surveyreg data=FinalDataNoAsthma;
+107        strata sdmvstra;
+108        cluster sdmvpsu;
+109        weight WTSA2YR;
+110        domain include;
+111        class cluster;
+112        model svi=cluster/ANOVA;
+113        run;
+NOTE: PROC SURVEYREG data=WORK.FINALDATANOASTHMA
+
+NOTE: PROC SURVEYREG completed.
+114
+115        proc surveyfreq data=FinalDataNoAsthma;
+116        strata sdmvstra;
+117        cluster sdmvpsu;
+118        weight WTSA2YR;
+119          table include*sex2*cluster /cl chisq;
+120          run;
+NOTE: PROC SURVEYFREQ data=WORK.FINALDATANOASTHMA
+
+NOTE: PROC SURVEYFREQ completed.
+121
+122          proc surveylogistic data=FinalDataNoAsthma;
+123        	class cluster3 (param=ref ref='0');
+124        	strata sdmvstra;
+125        	cluster sdmvpsu;
+126        	weight WTSA2YR;
+127        	domain include;
+128        	model cluster3(event='0')= svi / link=glogit DF=INFINITY CLPARM VADJUST=none COVB CORRB RSQUARE STB;
+129        	run;
+NOTE: PROC SURVEYLOGISTIC data=WORK.FINALDATANOASTHMA
+
+NOTE: PROC SURVEYLOGISTIC completed.
+130
+131        ***Run the full model, contolling for Age and Sex, which are not factors in the SVI***;
+132        proc surveylogistic data=FinalDataNoAsthma;
+133        	strata sdmvstra;
+134        	cluster sdmvpsu;
+135        	weight WTSA2YR;
+136        	domain include;
+137        	model cluster3(event='0')= svi sex2 ridageyr bmi4/ DF=INFINITY CLPARM VADJUST=none COVB CORRB RSQUARE STB;
+138        	run;
+NOTE: PROC SURVEYLOGISTIC data=WORK.FINALDATANOASTHMA
+
+NOTE: PROC SURVEYLOGISTIC completed.

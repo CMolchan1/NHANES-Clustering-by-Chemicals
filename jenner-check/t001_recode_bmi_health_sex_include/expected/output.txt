@@ -1,0 +1,53 @@
+                                                   The Jenner System             09:24 Saturday, November 28, 2026     1
+
+                                                   The FREQ Procedure
+
+                          BMDBMIC    bmi4    Frequency    Percent    Cumulative    Cumulative
+                                                                      Frequency       Percent
+                          -------------------------------------------------------------------
+                          1          0              12     36.36            12        36.36
+                          2          0               5     15.15            17        51.52
+                          3          1               8     24.24            25        75.76
+                          4          1               8     24.24            33       100.00
+
+                                                 Frequency Missing = 7
+
+                                                   The Jenner System             09:24 Saturday, November 28, 2026     2
+
+                                                   The FREQ Procedure
+
+                      HUQ010    generalhealth5    Frequency    Percent    Cumulative    Cumulative
+                                                                           Frequency       Percent
+                      ----------------------------------------------------------------------------
+                      1         0                         6     20.69             6        20.69
+                      2         1                         4     13.79            10        34.48
+                      3         2                         4     13.79            14        48.28
+                      4         3                         7     24.14            21        72.41
+                      5         3                         8     27.59            29       100.00
+
+                                                 Frequency Missing = 11
+
+                                                   The Jenner System             09:24 Saturday, November 28, 2026     3
+
+                                                   The FREQ Procedure
+
+                       HUQ030    routinecare3    Frequency    Percent    Cumulative    Cumulative
+                                                                          Frequency       Percent
+                       --------------------------------------------------------------------------
+                       1         0                       9     40.91             9        40.91
+                       2         1                       9     40.91            18        81.82
+                       3         0                       4     18.18            22       100.00
+
+                                                 Frequency Missing = 18
+
+                                                   The Jenner System             09:24 Saturday, November 28, 2026     4
+
+                                                  The MEANS Procedure
+
+                                              Analysis Variable : include
+
+                                                       N    N Miss
+                                                      ------------
+                                                      40         0
+                                                      ------------
+
