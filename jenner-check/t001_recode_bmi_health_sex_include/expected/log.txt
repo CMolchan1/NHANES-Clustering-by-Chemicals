@@ -1,0 +1,130 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          ***Mock rows shaped like the NHANES 2015-2016 variables the script reads (data.bmx_i, huq_i, demo_i, pah_i merged)***;
+4          data workdata1;
+5            input SEQN BMDBMIC HUQ010 HUQ030 RIAGENDR RIDAGEYR WTSA2YR;
+6            datalines;
+47         ;
+48         run;
+NOTE: DATA WORK.WORKDATA1
+
+NOTE: Processing inline DATALINES (40 lines)
+
+NOTE: The data set WORK.WORKDATA1 has 40 observations and 7 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+49
+50         ***RECODE AND CLEAN DATA***;
+51
+52         ***BMI - Child***;
+53         ***This had to be recoded because the expected cell count was too low for the chi-square. I re-coded underweight as "missing";
+54         ***And I collapsted "Obese" and "overweight";
+55         data workdata1; set workdata1;
+56         if BMDBMIC=1 then bmi4=0;
+57         if BMDBMIC=2 then bmi4=0;
+58         if BMDBMIC=3 then bmi4=1;
+59         if BMDBMIC=4 then bmi4=1;
+60         if BMDBMIC=. then bmi4=.;
+61         *check to see if recoding worked correctly;
+62         proc freq; tables BMDBMIC*bmi4/list;
+NOTE: DATA WORK.WORKDATA1
+
+
+NOTE: There were 40 observations read from the data set WORK.WORKDATA1.
+NOTE: The data set WORK.WORKDATA1 has 40 observations and 8 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+63         run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+64
+65
+66         ***General Health Condition for Use***;
+67         ***Collapsted "poor" and "fair" health because of expected cell counts less than 5 for the chi-sq;
+68         data workdata1; set workdata1;
+69         if HUQ010=1 then generalhealth5=0;
+70         if HUQ010=2 then generalhealth5=1;
+71         if HUQ010=3 then generalhealth5=2;
+72         if HUQ010=4 then generalhealth5=3;
+73         if HUQ010=5 then generalhealth5=3;
+74         if HUQ010=7 then generalhealth5=.;
+75         if HUQ010=9 then generalhealth5=.;
+76         if HUQ010=. then generalhealth5=.;
+77         proc freq; tables HUQ010*generalhealth5/list;
+NOTE: DATA WORK.WORKDATA1
+
+
+NOTE: There were 40 observations read from the data set WORK.WORKDATA1.
+NOTE: The data set WORK.WORKDATA1 has 40 observations and 9 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+78         run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+79
+80         ***Routine Place to go for Healthcare***;
+81         ***This had to be recoded to collapse "yes" and "more than 1 place" because of "more than one place" had too few for the chi-square;
+82         data workdata1; set workdata1;
+83         if HUQ030=1 then routinecare3=0;
+84         if HUQ030=2 then routinecare3=1;
+85         if HUQ030=3 then routinecare3=0;
+86         if HUQ030=7 then routinecare3=.;
+87         if HUQ030=9 then routinecare3=.;
+88         if HUQ030=. then routinecare3=.;
+89         proc freq; tables HUQ030*routinecare3/list;
+NOTE: DATA WORK.WORKDATA1
+
+
+NOTE: There were 40 observations read from the data set WORK.WORKDATA1.
+NOTE: The data set WORK.WORKDATA1 has 40 observations and 10 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+90         run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+91
+92         ***Sex***;
+93         data workdata1; set workdata1;
+94         if RIAGENDR=1 then sex2=0;
+95         if RIAGENDR=2 then sex2=1;
+96
+97         if sex2=0 then sex2_1=0;
+98         if sex2=1 then sex2_1=1;
+99         *check to see if recoding worked correctly* *proc freq; *tables RIAGENDR*sex2/list;
+100        run;
+NOTE: DATA WORK.WORKDATA1
+
+
+NOTE: There were 40 observations read from the data set WORK.WORKDATA1.
+NOTE: The data set WORK.WORKDATA1 has 40 observations and 12 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+101
+102        ***CREATE A DOMAIN FOR COMPLEX SURVEY ANALYSIS CALLED 'INCLUDE'. Do not include people younger than 6, older than 19, and with a subsample A weight of zero.
+103        Those with zero-value weights do not have laboratory tests according to NHANES, and their data can not be imputed with an output***;
+104        data workdata1; set workdata1;
+105        if WTSA2YR>0 and ridageyr >=6 and ridageyr <=19
+106        then include=1; else include=0;
+107        run;
+NOTE: DATA WORK.WORKDATA1
+
+
+NOTE: There were 40 observations read from the data set WORK.WORKDATA1.
+NOTE: The data set WORK.WORKDATA1 has 40 observations and 13 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+108
+109        proc means data = workdata1 n nmiss;
+110          *var _numeric_;
+111          var include;
+112        RUN ;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+113

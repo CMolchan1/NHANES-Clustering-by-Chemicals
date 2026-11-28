@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_recode_bmi_health_sex_include",
+  "source_file": "SAS Code/NHANES Clustering by Chemicals Project.sas",
+  "source_blob_sha": "750fce159c5e69ec3ab367908ca8f738ff046265",
+  "source_commit": "1d3c816c247da3f4fa93836673e6a3aab66cbcc3",
+  "notes": "Recode blocks (BMI, general health, routine care, sex) and the INCLUDE domain flag from the project script, run on 40 mock rows with the same variable names as the NHANES inputs."
+}

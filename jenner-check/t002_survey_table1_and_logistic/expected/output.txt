@@ -1,0 +1,884 @@
+                                                   The Jenner System             09:24 Saturday, November 28, 2026     1
+
+                                                   The FREQ Procedure
+
+                                              Table of cluster3 by cluster
+
+                                      cluster3     cluster
+
+                                      Frequency|
+                                      Percent  |
+                                      Row Pct  |
+                                      Col Pct  |       1|       2|       3|  Total
+                                      ---------+--------+--------+--------+
+                                             0 |     22 |      0 |      0 |     22
+                                               |  36.67 |   0.00 |   0.00 |  36.67
+                                               | 100.00 |   0.00 |   0.00 |
+                                               | 100.00 |   0.00 |   0.00 |
+                                      ---------+--------+--------+--------+
+                                             1 |      0 |     22 |     16 |     38
+                                               |   0.00 |  36.67 |  26.67 |  63.33
+                                               |   0.00 |  57.89 |  42.11 |
+                                               |   0.00 | 100.00 | 100.00 |
+                                      ---------+--------+--------+--------+
+                                      Total          22       22       16       60
+                                                  36.67    36.67    26.67   100.00
+
+                                                   The Jenner System             09:24 Saturday, November 28, 2026     2
+
+
+                                               The SURVEYMEANS Procedure
+
+     Data Summary
+
+     Number of Strata                    4
+     Number of Clusters                  8
+     Number of Observations              60
+     Sum of Weights                      1824485.7
+
+                                                                     95% CL for Mean
+Variable                N            Mean  Std Error of Mean
+--------------------------------------------------------------------------------------------
+ridageyr               60       11.617712           0.327502      10.7084212      12.5270033
+--------------------------------------------------------------------------------------------
+
+Statistics for include Domains
+                                                                                   95% CL for Mean
+     include  Variable                N            Mean  Std Error of Mean
+----------------------------------------------------------------------------------------------------------
+           0  ridageyr                5       12.274232           1.715147       7.5122197      17.0362444
+           1  ridageyr               55       11.526258           0.180988      11.0237538      12.0287622
+----------------------------------------------------------------------------------------------------------
+
+Statistics for cluster Domains
+                                                                                   95% CL for Mean
+     cluster  Variable                N            Mean  Std Error of Mean
+----------------------------------------------------------------------------------------------------------
+           1  ridageyr               22       11.060497           1.149122       7.8700223      14.2509712
+           2  ridageyr               22       10.450214           0.592117       8.8062336      12.0941946
+           3  ridageyr               16       13.948346           0.571431      12.3617989      15.5348932
+----------------------------------------------------------------------------------------------------------
+
+
+                                                   The Jenner System             09:24 Saturday, November 28, 2026     3
+
+
+                                               The SURVEYMEANS Procedure
+
+     Data Summary
+
+     Number of Strata                    4
+     Number of Clusters                  8
+     Number of Observations              60
+     Sum of Weights                      1824485.7
+
+                                                                     95% CL for Mean
+Variable                N            Mean  Std Error of Mean
+--------------------------------------------------------------------------------------------
+svi                    57        0.606790           0.037804      0.50182857      0.71175232
+--------------------------------------------------------------------------------------------
+
+Statistics for include Domains
+                                                                                   95% CL for Mean
+     include  Variable                N            Mean  Std Error of Mean
+----------------------------------------------------------------------------------------------------------
+           0  svi                     5        0.691093           0.104441      0.40111834      0.98106836
+           1  svi                    52        0.594120           0.035766      0.49481797      0.69342186
+----------------------------------------------------------------------------------------------------------
+
+Statistics for cluster Domains
+                                                                                   95% CL for Mean
+     cluster  Variable                N            Mean  Std Error of Mean
+----------------------------------------------------------------------------------------------------------
+           1  svi                    21        0.552708           0.086024      0.31386668      0.79155006
+           2  svi                    21        0.644847           0.036490      0.54353453      0.74615968
+           3  svi                    15        0.647724           0.047958      0.51457045      0.78087784
+----------------------------------------------------------------------------------------------------------
+
+
+                                                   The Jenner System             09:24 Saturday, November 28, 2026     4
+
+
+                                                The SURVEYREG Procedure
+
+                                  Regression Analysis for Dependent Variable ridageyr
+
+                                                      Data Summary            
+
+                                          Number of Observations            60
+                                          Sum of Weights             1824485.7
+                                          Weighted Mean of ridageyr   11.61771
+                                          Weighted Sum of ridageyr    21196350
+
+                                                     Design Summary       
+
+                                              Number of Strata           4
+                                              Number of Clusters         8
+
+                                                     Fit Statistics     
+
+                                                R-Square          0.1234
+                                                Root MSE          3.8562
+                                                Denominator DF         4
+
+                                                Class Level Information      
+
+                                           CLASS Variable    Levels  Values  
+                                           --------------  --------  --------
+                                           cluster                3  1 2 3   
+
+                                                 Analysis of Variance                            
+
+                      Source                 DF  Sum of Squares   Mean Square   F Value    Pr > F
+                      ---------------  --------  --------------  ------------  --------  --------
+                      Model                   2    3628094.3181  1814047.1590      4.01    0.0234
+                      Error                  57   25773652.7082   452169.3458                    
+                      Corrected Total        59   29401747.0262                                  
+
+                                                Tests of Model Effects         
+
+                                        Effect       Num DF   F Value    Pr > F
+                                        ---------  --------  --------  --------
+                                        Model             2     10.74    0.0246
+                                        Intercept         1   3771.17    <.0001
+                                        cluster           2     10.74    0.0246
+
+                             Note: The denominator degrees of freedom for the F tests is 4.
+
+
+                                                       include=0
+                                    Domain Regression Analysis for Variable ridageyr
+
+                                                    Domain Summary                 
+
+                                    Number of Observations                       60
+                                    Number of Observations in Domain              5
+                                    Number of Observations Not in Domain         55
+                                    Sum of Weights in Domain               223078.6
+                                    Weighted Mean of ridageyr              12.27423
+                                    Weighted Sum of ridageyr              2738118.5
+
+
+                                                       include=1
+                                    Domain Regression Analysis for Variable ridageyr
+
+                                                    Domain Summary                 
+
+                                    Number of Observations                       60
+                                    Number of Observations in Domain             55
+                                    Number of Observations Not in Domain          5
+                                    Sum of Weights in Domain              1601407.1
+                                    Weighted Mean of ridageyr              11.52626
+                                    Weighted Sum of ridageyr               18458231
+
+
+                                                   The Jenner System             09:24 Saturday, November 28, 2026     5
+
+
+                                                The SURVEYREG Procedure
+
+                                     Regression Analysis for Dependent Variable svi
+
+                                                     Data Summary           
+
+                                           Number of Observations         57
+                                           Sum of Weights          1707323.7
+                                           Weighted Mean of svi      0.60679
+                                           Weighted Sum of svi     1035987.7
+
+                                                     Design Summary       
+
+                                              Number of Strata           4
+                                              Number of Clusters         8
+
+                                                     Fit Statistics     
+
+                                                R-Square         0.03145
+                                                Root MSE          0.2630
+                                                Denominator DF         4
+
+                                                Class Level Information      
+
+                                           CLASS Variable    Levels  Values  
+                                           --------------  --------  --------
+                                           cluster                3  1 2 3   
+
+                                                  Analysis of Variance                           
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                   2       3633.1474    1816.5737      0.88    0.4220
+                       Error                  54     111896.7668    2072.1623                    
+                       Corrected Total        56     115529.9142                                 
+
+                                                Tests of Model Effects         
+
+                                        Effect       Num DF   F Value    Pr > F
+                                        ---------  --------  --------  --------
+                                        Model             2      0.47    0.6576
+                                        Intercept         1    610.33    <.0001
+                                        cluster           2      0.47    0.6576
+
+                             Note: The denominator degrees of freedom for the F tests is 4.
+
+
+                                                       include=0
+                                      Domain Regression Analysis for Variable svi
+
+                                                     Domain Summary                
+
+                                     Number of Observations                      57
+                                     Number of Observations in Domain             5
+                                     Number of Observations Not in Domain        52
+                                     Sum of Weights in Domain              223078.6
+                                     Weighted Mean of svi                   0.69109
+                                     Weighted Sum of svi                   154168.1
+
+
+                                                       include=1
+                                      Domain Regression Analysis for Variable svi
+
+                                                    Domain Summary                 
+
+                                    Number of Observations                       57
+                                    Number of Observations in Domain             52
+                                    Number of Observations Not in Domain          5
+                                    Sum of Weights in Domain              1484245.1
+                                    Weighted Mean of svi                    0.59412
+                                    Weighted Sum of svi                    881819.6
+
+
+                                                   The Jenner System             09:24 Saturday, November 28, 2026     6
+
+
+                                                The SURVEYFREQ Procedure
+
+  Data Summary
+
+  Number of Strata                4
+  Number of Clusters              8
+  Number of Observations         60
+  Sum of Weights          1824485.7
+
+  Table of sex2 by cluster
+  Controlling for include=0
+
+                                                                      95% Confidence
+                                                                    Limits for Percent
+                                       Std Err             Std Err
+                            Weighted    of Wgt                  of
+sex2   cluster  Frequency  Frequency      Freq   Percent   Percent
+--------------------------------------------------------------------------------------
+0      1                0    0.00000   0.00000    0.0000    0.0000    0.0000    0.0000
+       2                0    0.00000   0.00000    0.0000    0.0000    0.0000    0.0000
+       3                2      74461     52884   33.3787   17.1888  -14.3450   81.1025
+       Total            2      74461     52884   33.3787   17.1888  -14.3450   81.1025
+1      1                1      54374     54374   24.3743   24.9898  -45.0084   93.7570
+       2                1      45042     45042   20.1910   16.8166  -26.4994   66.8813
+       3                1      49202     49202   22.0560   23.5893  -43.4385   87.5505
+       Total            3     148618     45338   66.6213   17.1888   18.8975  114.3450
+Total  1                1      54374     54374   24.3743   24.9898  -45.0084   93.7570
+       2                1      45042     45042   20.1910   16.8166  -26.4994   66.8813
+       3                3     123663     72233   55.4348   27.9590  -22.1918  133.0613
+       Total            5     223079     69658  100.0000
+--------------------------------------------------------------------------------------
+
+  Rao-Scott Chi-Square Test
+
+  Pearson Chi-Square    2.0139
+  Design Correction           
+
+  Rao-Scott Chi-Square        
+  DF                         2
+  Pr > ChiSq                  
+
+  F Value                     
+  Num DF                     2
+  Den DF                     8
+  Pr > F                      
+
+  Sample Size = 5
+
+  Table of sex2 by cluster
+  Controlling for include=1
+
+                                                                      95% Confidence
+                                                                    Limits for Percent
+                                       Std Err             Std Err
+                            Weighted    of Wgt                  of
+sex2   cluster  Frequency  Frequency      Freq   Percent   Percent
+--------------------------------------------------------------------------------------
+0      1               12     458928     88806   28.6578    7.1796    8.7239   48.5917
+       2               10     202398     93554   12.6388    5.4803   -2.5770   27.8545
+       3                8     220186    155164   13.7495    8.5137   -9.8883   37.3874
+       Total           30     881512    150977   55.0461    5.0322   41.0745   69.0176
+1      1                9     244952     74252   15.2961    5.1674    0.9491   29.6431
+       2               11     342156     84790   21.3660    3.6597   11.2049   31.5271
+       3                5     132787     38595    8.2919    1.9079    2.9946   13.5891
+       Total           25     719895    116130   44.9539    5.0322   30.9824   58.9255
+Total  1               21     703881    143928   43.9539   11.2970   12.5883   75.3195
+       2               21     544554    140124   34.0047    6.4996   15.9590   52.0505
+       3               13     352972    160635   22.0414    7.7815    0.4364   43.6464
+       Total           55    1601407    212523  100.0000
+--------------------------------------------------------------------------------------
+
+  Rao-Scott Chi-Square Test
+
+  Pearson Chi-Square    3.6865
+  Design Correction     1.1723
+
+  Rao-Scott Chi-Square  3.1447
+  DF                         2
+  Pr > ChiSq            0.2076
+
+  F Value               1.5724
+  Num DF                     2
+  Den DF                     8
+  Pr > F                0.2655
+
+  Sample Size = 55
+
+
+                                                   The Jenner System             09:24 Saturday, November 28, 2026     7
+
+                                              The SURVEYLOGISTIC Procedure
+                                                   Model Information
+
+                                   Data Set                   WORK.FINALDATANOASTHMA          
+                                   Response Variable          cluster3                        
+                                   Number of Response Levels  2                               
+                                   Stratum Variable           sdmvstra                        
+                                   Number of Strata           4                               
+                                   Cluster Variable           sdmvpsu                         
+                                   Number of Clusters         8                               
+                                   Weight Variable            WTSA2YR                         
+                                   Model                      Generalized Logit               
+                                   Optimization Technique     Newton-Raphson                  
+                                   Variance Adjustment        None                            
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        57
+                                         Sum of Weights Read           1824486
+                                         Sum of Weights Used           1707324
+
+                                                    Response Profile                   
+
+                                 Ordered Value  cluster3  Total Frequency  Total Weight
+                                 -------------  --------  ---------------  ------------
+                                             1  0                      21     718798.40
+                                             2  1                      36     988525.30
+
+                               Logits modeled use cluster3='1' as the reference category.
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC           2324064.097               2270155.308
+                                  SC            2324076.448               2270180.009
+                                  -2 Log L      2324062.097               2270151.308
+
+                                  R-Square    0.0311  Max-rescaled R-Square    0.0418
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      0.7998         1      0.3712
+                                   Score                 0.7994         1      0.3713
+                                   Wald                  0.7778         1      0.3778
+
+               NOTE: First-order Rao-Scott design correction 2.2504 applied to the likelihood ratio test.
+
+                                        Analysis of Maximum Likelihood Estimates                                        
+
+                                                                            95% Confidence Limits
+Parameter  cluster3  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq                         Standardized Estimate
+---------  --------  --------  --------------  ---------------  ----------  ----------  ---------  ---------------------
+Intercept  0           0.5207          1.0226           0.2593      0.6106     -1.4835     2.5250                      .
+svi        0          -1.3981          1.5853           0.7778      0.3778     -4.5052     1.7090                -0.2151
+
+                                                 Odds Ratio Estimates                   
+
+                                                                   95% Confidence Limits
+                               Effect    cluster3  Point Estimate                       
+                               --------  --------  --------------  ----------  ---------
+                               svi       0                  0.247       0.011      5.524
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      52.5  Somers' D     0.056
+                             Percent Discordant      47.0  Gamma         0.056
+                             Percent Tied             0.5  Tau-a         0.026
+                             Pairs                    756  c             0.528
+
+                                              Estimated Covariance Matrix    
+
+                                          Parameter    Intercept_0      svi_0
+                                          -----------  -----------  ---------
+                                          Intercept_0     1.045684  -1.513756
+                                          svi_0          -1.513756   2.513167
+
+                                             Estimated Correlation Matrix    
+
+                                          Parameter    Intercept_0      svi_0
+                                          -----------  -----------  ---------
+                                          Intercept_0     1.000000  -0.933781
+                                          svi_0          -0.933781   1.000000
+
+                                                    Domain Summary                  
+
+                                      Domain  Number of Observations  Sum of Weights
+                                   ---------  ----------------------  --------------
+                                   include=0                       5       223078.60
+                                   include=1                      52       1484245.1
+
+Domain Analysis for domain include=0
+
+                                     Number of Observations Read                 60
+                                     Number of Observations Used                 57
+                                     Number of Observations in Domain             5
+                                     Number of Observations Not in Domain        52
+                                     Sum of Weights Read                    1824486
+                                     Sum of Weights Used                    1707324
+                                     Sum of Weights in Domain              223078.6
+
+                                                    Response Profile                   
+
+                                 Ordered Value  cluster3  Total Frequency  Total Weight
+                                 -------------  --------  ---------------  ------------
+                                             1  0                       1     54373.800
+                                             2  1                       4     168704.80
+
+                               Logits modeled use cluster3='1' as the reference category.
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC            247778.033                243608.063
+                                  SC             247788.348                243628.693
+                                  -2 Log L       247776.033                243604.063
+
+                                  R-Square    0.0185  Max-rescaled R-Square    0.0276
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      0.2419         1      0.6228
+                                   Score                 0.3196         1      0.5719
+                                   Wald                  0.2454         1      0.6203
+
+               NOTE: First-order Rao-Scott design correction 0.3865 applied to the likelihood ratio test.
+
+                                        Analysis of Maximum Likelihood Estimates                                        
+
+                                                                            95% Confidence Limits
+Parameter  cluster3  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq                         Standardized Estimate
+---------  --------  --------  --------------  ---------------  ----------  ----------  ---------  ---------------------
+Intercept  0          -0.2694          2.3048           0.0137      0.9069     -4.7866     4.2478                      .
+svi        0          -1.2830          2.5900           0.2454      0.6203     -6.3592     3.7933                -0.1974
+
+                                                 Odds Ratio Estimates                   
+
+                                                                   95% Confidence Limits
+                               Effect    cluster3  Point Estimate                       
+                               --------  --------  --------------  ----------  ---------
+                               svi       0                  0.277       0.002     44.401
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      75.0  Somers' D     0.500
+                             Percent Discordant      25.0  Gamma         0.500
+                             Percent Tied             0.0  Tau-a         0.200
+                             Pairs                      4  c             0.750
+
+                                              Estimated Covariance Matrix    
+
+                                          Parameter    Intercept_0      svi_0
+                                          -----------  -----------  ---------
+                                          Intercept_0     5.311913  -4.846549
+                                          svi_0          -4.846549   6.707841
+
+                                             Estimated Correlation Matrix    
+
+                                          Parameter    Intercept_0      svi_0
+                                          -----------  -----------  ---------
+                                          Intercept_0     1.000000  -0.811925
+                                          svi_0          -0.811925   1.000000
+
+Domain Analysis for domain include=1
+
+                                     Number of Observations Read                 60
+                                     Number of Observations Used                 57
+                                     Number of Observations in Domain            52
+                                     Number of Observations Not in Domain         5
+                                     Sum of Weights Read                    1824486
+                                     Sum of Weights Used                    1707324
+                                     Sum of Weights in Domain               1484245
+
+                                                    Response Profile                   
+
+                                 Ordered Value  cluster3  Total Frequency  Total Weight
+                                 -------------  --------  ---------------  ------------
+                                             1  0                      20     664424.60
+                                             2  1                      32     819820.50
+
+                               Logits modeled use cluster3='1' as the reference category.
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC           2041303.286               2000377.543
+                                  SC            2041315.496               2000401.964
+                                  -2 Log L      2041301.286               2000373.543
+
+                                  R-Square    0.0272  Max-rescaled R-Square    0.0364
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      0.4726         1      0.4918
+                                   Score                 0.4563         1      0.4993
+                                   Wald                  0.4603         1      0.4975
+
+               NOTE: First-order Rao-Scott design correction 3.0341 applied to the likelihood ratio test.
+
+                                        Analysis of Maximum Likelihood Estimates                                        
+
+                                                                            95% Confidence Limits
+Parameter  cluster3  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq                         Standardized Estimate
+---------  --------  --------  --------------  ---------------  ----------  ----------  ---------  ---------------------
+Intercept  0           0.5552          1.1955           0.2157      0.6424     -1.7880     2.8983                      .
+svi        0          -1.2966          1.9112           0.4603      0.4975     -5.0425     2.4493                -0.1995
+
+                                                 Odds Ratio Estimates                   
+
+                                                                   95% Confidence Limits
+                               Effect    cluster3  Point Estimate                       
+                               --------  --------  --------------  ----------  ---------
+                               svi       0                  0.273       0.006     11.580
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      50.5  Somers' D     0.019
+                             Percent Discordant      48.6  Gamma         0.019
+                             Percent Tied             0.9  Tau-a         0.009
+                             Pairs                    640  c             0.509
+
+                                              Estimated Covariance Matrix    
+
+                                          Parameter    Intercept_0      svi_0
+                                          -----------  -----------  ---------
+                                          Intercept_0     1.429239  -2.105869
+                                          svi_0          -2.105869   3.652774
+
+                                             Estimated Correlation Matrix    
+
+                                          Parameter    Intercept_0      svi_0
+                                          -----------  -----------  ---------
+                                          Intercept_0     1.000000  -0.921653
+                                          svi_0          -0.921653   1.000000
+
+
+                                                   The Jenner System             09:24 Saturday, November 28, 2026     8
+
+                                              The SURVEYLOGISTIC Procedure
+                                                   Model Information
+
+                                   Data Set                   WORK.FINALDATANOASTHMA          
+                                   Response Variable          cluster3                        
+                                   Number of Response Levels  2                               
+                                   Stratum Variable           sdmvstra                        
+                                   Number of Strata           4                               
+                                   Cluster Variable           sdmvpsu                         
+                                   Number of Clusters         8                               
+                                   Weight Variable            WTSA2YR                         
+                                   Model                      Binary Logit                    
+                                   Optimization Technique     Fisher's Scoring                
+                                   Variance Adjustment        None                            
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        40
+                                         Sum of Weights Read           1824486
+                                         Sum of Weights Used           1152122
+
+                                                    Response Profile                   
+
+                                 Ordered Value  cluster3  Total Frequency  Total Weight
+                                 -------------  --------  ---------------  ------------
+                                             1  0                      16     530057.70
+                                             2  1                      24     622064.60
+
+                                          Probability modeled is cluster3='0'.
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC           1589827.274               1473211.557
+                                  SC            1589839.231               1473271.343
+                                  -2 Log L      1589825.274               1473201.557
+
+                                  R-Square    0.0963  Max-rescaled R-Square    0.1286
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      1.0056      1.24      0.3923
+                                   Score              2629.0447         4      <.0001
+                                   Wald                191.9889         4      <.0001
+
+              NOTE: Second-order Rao-Scott design correction 2.2236 applied to the likelihood ratio test.
+
+                                        Analysis of Maximum Likelihood Estimates                                   
+
+                                                                       95% Confidence Limits
+     Parameter  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq                         Standardized Estimate
+     ---------  --------  --------------  ---------------  ----------  ----------  ---------  ---------------------
+     Intercept   -0.1249          1.6952           0.0054      0.9413     -3.4474     3.1977                      .
+     svi         -0.6287          1.8955           0.1100      0.7401     -4.3437     3.0864                -0.1080
+     sex2        -1.0289          0.3363           9.3575      0.0022     -1.6881    -0.3697                -0.2869
+     ridageyr     0.0531          0.0676           0.6172      0.4321     -0.0794     0.1857                 0.1130
+     bmi4         0.4307          0.6339           0.4618      0.4968     -0.8116     1.6731                 0.1189
+
+                                                 Odds Ratio Estimates              
+
+                                                              95% Confidence Limits
+                                    Effect    Point Estimate                       
+                                    --------  --------------  ----------  ---------
+                                    svi                0.533       0.013     21.898
+                                    sex2               0.357       0.185      0.691
+                                    ridageyr           1.055       0.924      1.204
+                                    bmi4               1.538       0.444      5.329
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      63.0  Somers' D     0.263
+                             Percent Discordant      36.7  Gamma         0.264
+                             Percent Tied             0.3  Tau-a         0.129
+                             Pairs                    384  c             0.632
+
+                                              Estimated Covariance Matrix                    
+
+                          Parameter   Intercept        svi        sex2    ridageyr       bmi4
+                          ---------  ----------  ---------  ----------  ----------  ---------
+                          Intercept    2.873665  -2.729936    0.151865  -0.0961514  0.0908559
+                          svi         -2.729936   3.592814   -0.462592   0.0692203  -0.655786
+                          sex2         0.151865  -0.462592    0.113126  0.00117776   0.197716
+                          ridageyr   -0.0961514  0.0692203  0.00117776  0.00457633  0.0123293
+                          bmi4        0.0908559  -0.655786    0.197716   0.0123293   0.401809
+
+                                              Estimated Correlation Matrix                  
+
+                            Parameter  Intercept        svi       sex2   ridageyr       bmi4
+                            ---------  ---------  ---------  ---------  ---------  ---------
+                            Intercept   1.000000  -0.849605   0.266354  -0.838453  0.0845523
+                            svi        -0.849605   1.000000  -0.725605   0.539830  -0.545802
+                            sex2        0.266354  -0.725605   1.000000  0.0517627   0.927367
+                            ridageyr   -0.838453   0.539830  0.0517627   1.000000   0.287521
+                            bmi4       0.0845523  -0.545802   0.927367   0.287521   1.000000
+
+                                                    Domain Summary                  
+
+                                      Domain  Number of Observations  Sum of Weights
+                                   ---------  ----------------------  --------------
+                                   include=0                       3       119502.50
+                                   include=1                      37       1032619.8
+
+Domain Analysis for domain include=0
+
+                                     Number of Observations Read                 60
+                                     Number of Observations Used                 40
+                                     Number of Observations in Domain             3
+                                     Number of Observations Not in Domain        37
+                                     Sum of Weights Read                    1824486
+                                     Sum of Weights Used                    1152122
+                                     Sum of Weights in Domain              119502.5
+
+                                                    Response Profile                   
+
+                                 Ordered Value  cluster3  Total Frequency  Total Weight
+                                 -------------  --------  ---------------  ------------
+                                             1  0                       0        0.0000
+                                             2  1                       3     119502.50
+
+                                          Probability modeled is cluster3='0'.
+
+                                                Model Convergence Status          
+
+                                      Complete separation of data points detected.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC                 2.000                     6.003
+                                  SC                 11.691                    35.076
+                                  -2 Log L            0.000                     0.003
+
+                                R-Square   -0.0000  Max-rescaled R-Square  -8892095.2800
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     -5.9527      1.97      1.0000
+                                   Score                 0.0000         2      1.0000
+                                   Wald                  0.0000         2      1.0000
+
+              NOTE: Second-order Rao-Scott design correction 0.0149 applied to the likelihood ratio test.
+
+                                        Analysis of Maximum Likelihood Estimates                                   
+
+                                                                       95% Confidence Limits
+     Parameter  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq                         Standardized Estimate
+     ---------  --------  --------------  ---------------  ----------  ----------  ---------  ---------------------
+     Intercept  -18.2104          1.3722         176.1299      <.0001    -20.8998   -15.5210                      .
+     svi               0          1.9373           0.0000      1.0000     -3.7970     3.7970                      0
+     sex2              0          1.3371           0.0000      1.0000     -2.6208     2.6208                      0
+     ridageyr          0               .                .           .           .          .                      0
+     bmi4              0               .                .           .           .          .                      0
+
+                                                 Odds Ratio Estimates              
+
+                                                              95% Confidence Limits
+                                    Effect    Point Estimate                       
+                                    --------  --------------  ----------  ---------
+                                    svi                1.000       0.022     44.567
+                                    sex2               1.000       0.073     13.746
+                                    ridageyr           1.000           .          .
+                                    bmi4               1.000           .          .
+
+                                              Estimated Covariance Matrix                  
+
+                             Parameter  Intercept        svi       sex2  ridageyr      bmi4
+                             ---------  ---------  ---------  ---------  --------  --------
+                             Intercept   1.882807  -2.278101   0.131034         0         0
+                             svi        -2.278101   3.753049  -1.039595         0         0
+                             sex2        0.131034  -1.039595   1.787968         0         0
+                             ridageyr           0          0          0         0         0
+                             bmi4               0          0          0         0         0
+
+                                              Estimated Correlation Matrix                 
+
+                             Parameter  Intercept        svi       sex2  ridageyr      bmi4
+                             ---------  ---------  ---------  ---------  --------  --------
+                             Intercept   1.000000  -0.856994  0.0714169         0         0
+                             svi        -0.856994   1.000000  -0.401321         0         0
+                             sex2       0.0714169  -0.401321   1.000000         0         0
+                             ridageyr           0          0          0         0         0
+                             bmi4               0          0          0         0         0
+
+Domain Analysis for domain include=1
+
+                                     Number of Observations Read                 60
+                                     Number of Observations Used                 40
+                                     Number of Observations in Domain            37
+                                     Number of Observations Not in Domain         3
+                                     Sum of Weights Read                    1824486
+                                     Sum of Weights Used                    1152122
+                                     Sum of Weights in Domain               1032620
+
+                                                    Response Profile                   
+
+                                 Ordered Value  cluster3  Total Frequency  Total Weight
+                                 -------------  --------  ---------------  ------------
+                                             1  0                      16     530057.70
+                                             2  1                      21     502562.10
+
+                                          Probability modeled is cluster3='0'.
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC           1430784.793               1282941.249
+                                  SC            1430796.641               1283000.487
+                                  -2 Log L      1430782.793               1282931.249
+
+                                  R-Square    0.1334  Max-rescaled R-Square    0.1779
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      1.3190      1.30      0.3343
+                                   Score               124.8789         4      <.0001
+                                   Wald                124.9413         4      <.0001
+
+              NOTE: Second-order Rao-Scott design correction 2.0726 applied to the likelihood ratio test.
+
+                                        Analysis of Maximum Likelihood Estimates                                   
+
+                                                                       95% Confidence Limits
+     Parameter  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq                         Standardized Estimate
+     ---------  --------  --------------  ---------------  ----------  ----------  ---------  ---------------------
+     Intercept   -0.2124          1.9373           0.0120      0.9127     -4.0094     3.5846                      .
+     svi         -0.6939          2.1402           0.1051      0.7458     -4.8886     3.5008                -0.1192
+     sex2        -1.1384          0.2253          25.5220      <.0001     -1.5800    -0.6967                -0.3174
+     ridageyr     0.1023          0.0833           1.5082      0.2194     -0.0610     0.2655                 0.2175
+     bmi4         0.0462          0.5350           0.0075      0.9312     -1.0024     1.0948                 0.0128
+
+                                                 Odds Ratio Estimates              
+
+                                                              95% Confidence Limits
+                                    Effect    Point Estimate                       
+                                    --------  --------------  ----------  ---------
+                                    svi                0.500       0.008     33.142
+                                    sex2               0.320       0.206      0.498
+                                    ridageyr           1.108       0.941      1.304
+                                    bmi4               1.047       0.367      2.989
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      64.3  Somers' D     0.286
+                             Percent Discordant      35.7  Gamma         0.286
+                             Percent Tied             0.0  Tau-a         0.144
+                             Pairs                    336  c             0.643
+
+                                              Estimated Covariance Matrix                     
+
+                          Parameter   Intercept         svi        sex2    ridageyr       bmi4
+                          ---------  ----------  ----------  ----------  ----------  ---------
+                          Intercept    3.753036   -3.626814  -0.0576762   -0.116605   0.255681
+                          svi         -3.626814    4.580455  -0.0640786   0.0665317  -0.732202
+                          sex2       -0.0576762  -0.0640786   0.0507754  0.00100847  0.0792103
+                          ridageyr    -0.116605   0.0665317  0.00100847  0.00693790  0.0113236
+                          bmi4         0.255681   -0.732202   0.0792103   0.0113236   0.286247
+
+                                              Estimated Correlation Matrix                  
+
+                            Parameter  Intercept        svi       sex2   ridageyr       bmi4
+                            ---------  ---------  ---------  ---------  ---------  ---------
+                            Intercept   1.000000  -0.874741  -0.132123  -0.722625   0.246682
+                            svi        -0.874741   1.000000  -0.132872   0.373216  -0.639450
+                            sex2       -0.132123  -0.132872   1.000000  0.0537308   0.657030
+                            ridageyr   -0.722625   0.373216  0.0537308   1.000000   0.254098
+                            bmi4        0.246682  -0.639450   0.657030   0.254098   1.000000
+
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_survey_table1_and_logistic",
+  "source_file": "SAS Code/NHANES Clustering by Chemicals Project.sas",
+  "source_blob_sha": "750fce159c5e69ec3ab367908ca8f738ff046265",
+  "source_commit": "1d3c816c247da3f4fa93836673e6a3aab66cbcc3",
+  "notes": "Cluster3 recode, SURVEYMEANS/SURVEYREG/SURVEYFREQ Table 1 steps and the crude and adjusted SURVEYLOGISTIC models from the project script, run on 60 mock FinalDataNoAsthma rows."
+}
